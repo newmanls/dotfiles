@@ -1,10 +1,8 @@
--- PLUGINS
-
 vim.pack.add({
     'https://github.com/MeanderingProgrammer/render-markdown.nvim',
-    'https://github.com/bullets-vim/bullets.vim',
     'https://github.com/brianhuster/live-preview.nvim',
-    'https://github.com/nvim-lua/plenary.nvim',
+    'https://github.com/bullets-vim/bullets.vim',
+    'https://github.com/nvim-lua/plenary.nvim', -- for obsidian-sync
     'https://github.com/obsidian-nvim/obsidian.nvim',
 })
 

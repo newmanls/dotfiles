@@ -2,6 +2,7 @@ vim.pack.add({
     'https://github.com/kassio/neoterm',
     'https://github.com/rolv-apneseth/tfm.nvim',
     'https://github.com/stevearc/oil.nvim',
+    'https://github.com/hat0uma/csvview.nvim',
 })
 
 
@@ -52,4 +53,19 @@ vim.keymap.set(
     '-',
     '<CMD>Oil<CR>',
     { desc = 'Open parent directory with Oil' }
+)
+
+
+-- csvview
+require('csvview').setup({
+    view = {
+        display_mode = 'border'
+    }
+})
+
+vim.keymap.set(
+    '',
+    '<leader>pv',
+    '<Cmd>CsvViewToggle<CR>',
+    { desc = 'Toggle csv view' }
 )

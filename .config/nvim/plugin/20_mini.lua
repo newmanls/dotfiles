@@ -1,4 +1,7 @@
-vim.pack.add({ 'https://github.com/nvim-mini/mini.nvim' })
+vim.pack.add({ {
+    src = 'https://github.com/nvim-mini/mini.nvim',
+    version = '*',
+} })
 
 
 -- No-config modules
@@ -48,11 +51,7 @@ vim.notify = MiniNotify.make_notify()
 
 
 -- MiniPick
-require('mini.pick').setup({
-    window = {
-        prompt_caret = '█',
-    },
-})
+require('mini.pick').setup()
 
 vim.ui.select = MiniPick.ui_select
 
@@ -155,7 +154,6 @@ require('mini.operators').setup({
     multiply = { prefix = '' },
     replace = { prefix = '' },
 })
-
 
 
 -- MiniSnippets
