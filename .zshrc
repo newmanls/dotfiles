@@ -43,7 +43,7 @@ alias dots='/usr/bin/git --git-dir=$HOME/.dotfiles/ --work-tree=$HOME'
 # }}}
 # Command history {{{
 HISTFILE="${XDG_CACHE_HOME:-${HOME}/.cache}/zsh/history"
-HISTSIZE=1000
+HISTSIZE=10000
 SAVEHIST=$HISTSIZE
 setopt appendhistory
 setopt sharehistory
