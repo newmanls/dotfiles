@@ -6,7 +6,7 @@
 /*.panel-header,*/
 /*#unified-extensions-view>toolbarseparator:first-of-type,*/
 /*.unified-extensions-item-message-deck,*/
-.titlebar-spacer,
-.titlebar-buttonbox-container {
+/* .titlebar-buttonbox-container, */
+.titlebar-spacer {
     display: none !important;
 }
