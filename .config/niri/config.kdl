@@ -33,6 +33,7 @@ output "PNP(JEP) ZETA ONE 2.0 0x00000001" {
     mode "1920x1080@144"
     position x=0 y=0
     focus-at-startup
+    variable-refresh-rate on-demand=true
 }
 
 output "Lenovo Group Limited L197 Wide V1VM278" {
@@ -128,6 +129,7 @@ window-rule {
     draw-border-with-background true
     clip-to-geometry true
     geometry-corner-radius 12
+    variable-refresh-rate "fullscreen-only"
 }
 
 // Enable shadows on floating windows
@@ -235,7 +237,7 @@ binds {
     Mod+Ctrl+R       { spawn "matugen-random"; }
 
     Ctrl+Alt+Delete    { quit; }
-    Mod+O repeat=false { toggle-overview; }
+    Mod                { release { toggle-overview; }; }
     Mod+Q repeat=false { close-window; }
 
     Mod+F              { toggle-window-floating; }
